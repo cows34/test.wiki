@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-ff
+<img src=http://kyprizel.net/x.png>
